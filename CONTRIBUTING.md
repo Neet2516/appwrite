@@ -1,3 +1,6 @@
+Conrtiuting to firtst commit in aopwite
+
+
 # Contributing
 
 We would :heart: you to contribute to Appwrite and help make it better! We want contributing to Appwrite to be fun, enjoyable, and educational for anyone and everyone. All contributions are welcome, including issues, and new docs, as well as updates and tweaks, blog posts, workshops, and more.
